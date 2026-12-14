@@ -557,7 +557,7 @@ export default function DashboardHome() {
                 )}
                 {canCreateProfiles && (
                   <Link
-                    href=""
+                    href="/dashboard/profiles/new"
                     // href="/dashboard/profiles/new"
                     className=" group flex min-h-[68px] items-center gap-3 rounded-md border border-[#E5E7EB] bg-white px-3.5 py-3 transition hover:border-[#D8C99F] hover:bg-[#FCFBF7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C89B2C]"
                   >

@@ -522,7 +522,7 @@ export default function ProfilesPage() {
         </div>
         {canCreate && (
           <Link
-            href=""
+            href="/dashboard/profiles/new"
             // href="/dashboard/profiles/new"
             className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-[#0B2A4A] px-5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#123E68]"
           >
